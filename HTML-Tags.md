@@ -1,5 +1,5 @@
 - `<i>` --> text in “alternate voice” or “mood”
-- `<b>` --> “stylistically offset” text
+- `<b class="lead">` --> “stylistically offset” text
 
 
 * `<em>` --> “stress emphasis”
