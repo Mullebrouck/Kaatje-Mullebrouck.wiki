@@ -1,4 +1,4 @@
-**Setting up new HTML file: **
+**Setting up new HTML file:**
 
 ```html
 <!DOCTYPE html>
