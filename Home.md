@@ -1,1 +1,3 @@
-Welcome to the HTML-CSS wiki!
+Setting up new HTML file: 
+
+<!DOCTYPE html>
