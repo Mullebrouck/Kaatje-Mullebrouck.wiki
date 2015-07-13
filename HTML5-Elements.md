@@ -72,10 +72,55 @@ Section with navigation links --> used for major navigation
 </nav>
 ```
 
-**Article**
+**Article** 
+
+- blog post
+- news story
+- comment post
+- review 
+
+```html
+<article>
+  <...>
+</article>
+```
+
 
 **Main**
 
-**Figure**
+Main content of your document
+
+- Do NOT have more than 1 `<main>` in doc
+- Do NOT include `<main>` in other elements
+
+```html
+<main>
+  <...>
+</main>
+```
+
+
+**Figure/Figcaption**
+
+Common use `<figure>`: for image within `<article>`
+```html
+<figure>
+  <img src="image.png" alt="...">
+</figure>
+```
+
+Figcaption = caption or legend for `<figure>`
+
+```html
+<figure>
+  <img src="image.png" alt="...">
+  <figcaption>CAPTION FOR PICTURE</figcaption>
+</figure>
+```
 
 **Time**
+
+
+```html
+<time datetime="yyy-mm-dd">mm/dd/yyyy</time>
+```
