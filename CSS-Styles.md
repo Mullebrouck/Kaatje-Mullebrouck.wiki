@@ -32,7 +32,7 @@ Multiple box-shadows:
 ```css
 .box {
   box-shadow:
-    ..px ..px ..px #000;
+    ..px ..px ..px #000, 
     inset ..px ..px ..px blue;
 }
 ```
