@@ -12,6 +12,7 @@ border-top-right-radius:  ;
 border-bottom-right-radius:  ;
 border-bottom-left-radius:  ;
 ```
+_To make it a circle use: `<50%>`_
 
 **Box Shadow**
 
