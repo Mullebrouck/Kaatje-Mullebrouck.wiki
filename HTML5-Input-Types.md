@@ -1,3 +1,5 @@
+###Input Types
+
 **Search Input**
 
 ```html
@@ -62,3 +64,50 @@ You will get a slider with the range input.
 <input type="color" /> 
 
 ```
+
+
+###Form Elements
+
+**Datalist (Autocomplete suggestion)**
+
+```html
+<input type="text" list="browsers" />
+<datalist id="browsers">
+  <option value="Chrome">
+  <option value="Firefox">
+  <option value="Internet Explorer">
+  <option value="Opera">
+  <option value="Safari">
+</datalist>
+```
+Value of `<list>` and `<id>` need to be the same, so they will be linked together.
+
+`<option value>` allows you to get autocomplete suggestions when you type: F...-> Firefox
+
+
+###Form Attributes
+
+**Placeholder Attribute**
+
+```html
+<input type="text" placeholder="PUT TEXT HERE" />
+```
+
+**Autofocus Attribute**
+
+```html
+<input type="text" autofocus />
+```
+
+**Require Attribute**
+
+```html
+<input type="text" required />
+```
+
+**Pattern Attribute**
+
+```html
+<input type="text" pattern="[0-9]{3}" /> Ex: we want pattern to be 3 0-9 digits
+```
+Get error until pattern matches. 
