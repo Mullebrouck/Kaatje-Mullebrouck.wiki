@@ -53,9 +53,9 @@ Margins, borders, padding and content.
 
 Three different values for Box-Sizing:
 
-- `Content-box:` just content width and Height (Default Value)
-- `Padding-box:` Width and Height of Content and Padding
-- `Border-box:` Width and Height of Content, Padding and Margin
+- `box-sizing: content-box` just content width and Height (Default Value)
+- `box-sizing: padding-box` Width and Height of Content and Padding
+- `box-sizing: border-box` Width and Height of Content, Padding and Margin
 
 **Multiple Backgrounds**
 **Color**
