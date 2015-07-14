@@ -18,7 +18,7 @@ _To make it a circle use: `50%`_
 
 ```css
 .box {
-  box-shadow <inset> <offset -x> <offset-y> <blur-radius> <spread-radius> <color> ;
+  box-shadow: <inset> <offset -x> <offset-y> <blur-radius> <spread-radius> <color> ;
 }
 ```
 - `<inset>` = when not specified, you will get a drop shadow
