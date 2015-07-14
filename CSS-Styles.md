@@ -53,11 +53,74 @@ Margins, borders, padding and content.
 
 Three different values for Box-Sizing:
 
-- `box-sizing: content-box` just content width and Height (Default Value)
-- `box-sizing: padding-box` Width and Height of Content and Padding
-- `box-sizing: border-box` Width and Height of Content, Padding and Border
+- `box-sizing: content-box;` just content width and Height (Default Value)
+- `box-sizing: padding-box;` Width and Height of Content and Padding
+- `box-sizing: border-box;` Width and Height of Content, Padding and Border
 
 **Multiple Backgrounds**
+
+Specify background-images in comma-delimited list:
+```css
+.background {
+  background-image: url(Image.png), url(Image2.png);
+  background-postition: top left, center right;
+  background-repeat: no-repeat, no-repeat;
+}
+```
+or short:
+```css 
+.background {
+  background:
+    url(Image.png) top left no-repeat,
+    url(Image2.png) center right no-repeat;
+}
+```
+
 **Color**
+
+RGBa --> a = alpha (opacity)
+
+```css
+.color {
+  color: rgba(0, 0, 0, 0.75)
+}
+```
+
+HSLa --> Hue, Saturation, Lightness, Alpha (opacity)
+
+```css
+.color {
+  color: hsla(Hue, saturation%, ligh%, opacity)
+}
+```
+
 **Opacity**
+
+```css
+.color {
+ opacity: ..% ;
+}
+```
+Note: _Opacity will apply to nested elements_
+
+
 **Gradients**
+
+- Linear Gradients
+
+```css
+.gradient {
+  background: linear-gradient(<angle> to <side-or-corner>, <color-stop>s);
+}
+```
+-`angle` = in degrees (deg) or use keyword
+   + to top --> 0deg
+   + to bottom --> 180deg
+   + to right --> 270deg
+   + to left --> 90deg
+
+-`side-or-corner` = two keywords: Horizontal (left or right) and Vertical (top or bottom)
+-`color-stop` = color and stop position (can be length or percentage)
+
+
+- Radial Gradients
