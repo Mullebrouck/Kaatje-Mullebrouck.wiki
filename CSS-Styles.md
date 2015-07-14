@@ -6,6 +6,12 @@ Add's Rounded corners to corners
 border-radius: ...px; (all borders are the same)
 border-radius: <top left> <top right> <bottom right> <bottom left> ;
 ```
+```css
+border-top-left-radius:  ;
+border-top-right-radius:  ;
+border-bottom-right-radius:  ;
+border-bottom-left-radius:  ;
+```
 
 **Box Shadow**
 
