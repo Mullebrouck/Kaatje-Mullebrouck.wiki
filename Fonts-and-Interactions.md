@@ -23,7 +23,7 @@ You can use different weights with @font-face
 }
 
 h1 {
- font-family: bold, Helvetica;
+ font-weight: bold, Helvetica;
 }
 ```
 
