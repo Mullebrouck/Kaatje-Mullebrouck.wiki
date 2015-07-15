@@ -124,3 +124,14 @@ Note: _Opacity will apply to nested elements_
 
 
 - Radial Gradients
+
+```css
+.gradient {
+  background: 
+    radial-gradient(<shape> <size> at <position, <colo-stop>s);
+}
+```
+- `shape` = circle or ellipse(default)
+- `size` = closest-side, closest-corner, farthest-side, farthest-corner(default) --> length or percentage
+- `position` = same as background-position (center = default)
+- `color-stop` = color and optional stop position --> length or percentage
