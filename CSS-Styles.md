@@ -128,7 +128,7 @@ Note: _Opacity will apply to nested elements_
 ```css
 .gradient {
   background: 
-    radial-gradient(<shape> <size> at <position, <colo-stop>s);
+    radial-gradient(<shape> <size> at <position>, <color-stop>s);
 }
 ```
 - `shape` = circle or ellipse(default)
