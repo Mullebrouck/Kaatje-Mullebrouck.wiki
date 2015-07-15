@@ -99,7 +99,7 @@ example:
 
 ```css
 .NAME OF CLASS img {
-  float: left;
+  float: left, right or center;
   padding-right: 10px; (to make sure you have some space between image and text)
 }
 ```
