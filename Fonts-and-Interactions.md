@@ -89,14 +89,14 @@ Translate Individually:
 ### Transitions
 
 ```css
- transition: <property> <duration> <time-function> <delay>;
+ transition: <property> <duration> <timing-function> <delay>;
 ```
 Transition Individually:
 ```css
 .element {
  transition-property: ;
  transition-duration: ;
- transition-time-function: ;
+ transition-timing-function: ;
  transition-delay: ;
 }
 ```
