@@ -96,7 +96,7 @@ Transition Individually:
 .element {
  transition-property: ;
  transition-duration: ;
- transition-timing-function: ;
+ transition-time-function: ;
  transition-delay: ;
 }
 ```
