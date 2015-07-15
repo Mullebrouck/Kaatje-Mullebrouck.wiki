@@ -100,7 +100,7 @@ Transition Individually:
  transition-delay: ;
 }
 ```
-- `<property>` = property you want to transition, like background=color
+- `<property>` = property you want to transition, if all properties use = all
 - `<duration>` = duration transition (default = 0)
 - `<time-function>` = timing of transition
 (_ease, ease-in, ease-in-put, linear, cubic-bezier, step-start, step-end, steps()_)
