@@ -117,4 +117,23 @@ Priority of the selector:
 - fourth digit: # of element selectors
 `p { color: #fff }` --> 0, 0, 0, 1
 
+
+# Overflow
+
+`overflow: visible auto hidden scroll;`
+
+- `visible` = shows content beyond container boundaries
+- `auto` = adds scrollbar when content overflows
+- `hidden` = hides overflowing content
+- `scroll` = adds scrollbar
+
+
+# Positioning
+
+`position: static relative absolute fixed;`
+
+- `static` = 
+- `relative` = 
+- `absolute` = 
+- `fixed` = 
   
