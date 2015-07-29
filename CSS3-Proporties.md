@@ -168,6 +168,16 @@ position element = value other than static
 - by default:
 `<div> <p> <ul> <ol> <li> <h1 --> h6>`
 
+**inline element**
+- found within block - elements
+- take up space of content
+- no line-break
+- by default:
+`<span> <a> <em> <img> <strong>`
+
+**inline-block element**
+- not by default, needs to be applied
+- same flow as inline, but behaves like block
 
 
 
