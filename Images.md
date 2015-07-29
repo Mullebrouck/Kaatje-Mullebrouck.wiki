@@ -127,8 +127,18 @@ example:
   width: 400px;
   overflow: hidden;
 }
+```
+```css
 .crop img {
   height: auto;
   width: 400px;
 }
 ```
+portrait images: 
+```css
+.crop img {
+  height: 300px;
+  width: auto;
+}
+```
+
