@@ -128,17 +128,17 @@ example:
   overflow: hidden;
 }
 ```
++ landscape images: 
 ```css
 .crop img {
   height: auto;
   width: 400px;
 }
 ```
-portrait images: 
++ portrait images: 
 ```css
 .crop img {
   height: 300px;
   width: auto;
 }
 ```
-
