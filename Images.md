@@ -120,8 +120,11 @@ example:
        <p> </p>
    </li>
 </ul>
+```
+```css
 .crop {
   height: 300px;
   width: 400px;
   overflow: hidden;
 }
+```
