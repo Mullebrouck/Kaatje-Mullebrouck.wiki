@@ -158,4 +158,17 @@ position element = value other than static
 - border = `border`
 - margin = `margin`
 - Box width = `content width + adding width + border width;`
+
+# Display 
+
+`display: none / block / inline / inline-block;`
+
+**block element**
+- full width of container
+- by default:
+`<div> <p> <ul> <ol> <li> <h1 --> h6>`
+
+
+
+
   
