@@ -149,5 +149,5 @@ position element = value other than static
 - padding = `padding`
 - border = `border`
 - margin = `margin`
-- Box width = `content area + adding area + border area;`
+- Box width = `content width + adding width + border width;`
   
