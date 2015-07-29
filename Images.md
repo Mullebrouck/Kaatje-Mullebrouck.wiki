@@ -160,3 +160,29 @@ To let text disappear add `text-indent` in css
   text-indent: -9999px;
 }
 ```
+
+# Sprites
+
+```html
+<a href="#" class="CLASSNAME"> Place text from image in here </a>
+```
+To let text disappear add `text-indent` in css
+```css
+.logo {
+  background: url(IMAGE);
+  display: block;
+  width: 100px;
+  height: 100px;
+  text-indent: -9999px;
+}
+``` 
+When adding `:hover, :focus` problems will occur
+```css
+.logo:hover, .logo: focus{
+}
+``` 
+Need to combine the images in one file and use `background-position`
+.logo:hover, .logo: focus{
+  background-position: 0 -100px; (depending what height of first image is)
+}
+``` 
