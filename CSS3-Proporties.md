@@ -139,4 +139,12 @@ position element = value other than static
 - `relative` = only shifts when using positioning properties
 - `absolute` = manual positioning
 - `fixed` = gives it a specific place, no matter what
+
+# Box Model
+
+- content = `width`
+- padding = `padding`
+- border = `border`
+- margin = `margin`
+- Box width = `content area + adding area + border area;`
   
