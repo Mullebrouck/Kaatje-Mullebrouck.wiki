@@ -182,6 +182,7 @@ When adding `:hover, :focus` problems will occur
 }
 ``` 
 Need to combine the images in one file and use `background-position`
+```css
 .logo:hover, .logo: focus{
   background-position: 0 -100px; (depending what height of first image is)
 }
