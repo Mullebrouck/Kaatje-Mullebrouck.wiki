@@ -203,7 +203,7 @@ li {
   margin-right: 20px;
 }
 ```
-First set up chared styles:
+
 ```css
 .CLASSNAME1, .CLASSNAME2 {
   background: url(IMAGE);
