@@ -55,8 +55,6 @@ background-repeat: repeat;
 background: COLOR IMAGE POSITION REPEAT;
 ```
 
-
-
 **Writing on top of background images**
 
 Create empty div container that contains background and put text tags in it. 
@@ -104,8 +102,8 @@ example:
 }
 ```
 
-
-
-
 ## user interface images
 - help to understand the content of the page
+
+## Cropping Images
+
