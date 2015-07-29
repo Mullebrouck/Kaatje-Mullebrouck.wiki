@@ -127,6 +127,9 @@ Priority of the selector:
 - `hidden` = hides overflowing content
 - `scroll` = adds scrollbar
 
+- `overflow-x`
+- `overflow-y`
+
 
 # Positioning
 
