@@ -4,7 +4,7 @@
 (put them in one folder)
 
 ```html
-<img src=“LOCATION IMAGE “ alt=“ PUT HERE DESCRIPTION OF IMAGE“ >
+<img src="LOCATION IMAGE" alt="PUT HERE DESCRIPTION OF IMAGE" >
 ```
 
 * Always "inline" level (_Can't be centered with text-align_)
