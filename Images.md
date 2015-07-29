@@ -1,4 +1,4 @@
-## content images
+# content images
 - Actual images on page that are necessary
 - display logo/site
 (put them in one folder)
@@ -31,7 +31,7 @@ padding: 0;
 ```
 
 
-## layout images  
+# layout images  
 - part of background to make layout nicer
 - only added in CSS
 
@@ -78,7 +78,7 @@ Create empty div container that contains background and put text tags in it.
 ```
 
 
-## Floating images
+# Floating images
 - used when you want to put text and images next to each other
 
 * put content you want to have together in a `<li>`
@@ -102,10 +102,10 @@ example:
 }
 ```
 
-## user interface images
+# user interface images
 - help to understand the content of the page
 
-## Cropping Images
+# Cropping Images
 
 **Overflow Crop Method**
 
@@ -140,5 +140,23 @@ example:
 .crop img {
   height: 300px;
   width: auto;
+}
+```
+
+# Replacement images
+
+Adding descriptive text to image replacement elements. (like logo with text)
+
+```html
+<a href="#" class="CLASSNAME"> Place text from image in here </a>
+```
+To let text disappear add `text-indent` in css
+```css
+.logo {
+  background: url(IMAGE);
+  display: block;
+  width: 100px;
+  height: 100px;
+  text-indent: -9999px;
 }
 ```
