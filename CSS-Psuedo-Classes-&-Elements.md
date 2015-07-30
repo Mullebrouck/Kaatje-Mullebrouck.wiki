@@ -1,0 +1,22 @@
+#Psuedo Classes
+
+start with `:` = selecting element based on state and position
+
+```css
+:first-child / :last-child / :only-child
+```
+links:
+```css
+:hover / :focus / :active / :visited
+```
+nth-child:
+```css
+:nth-child() / :nth-of-type()
+```
+:nth-child(an + b)` = intervals of a, starting with element at position b or 0
+
+- `:nth-child(even)` = selecting even elements
+- `:nth-child(odd)` = selecting odd elements
+- `:nth-child(2n)` = selecting even elements
+- `:nth-child(2n+1)` = selecting odd elements
+- `:nth-child(3n)` = selecting every third element
