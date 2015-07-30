@@ -23,7 +23,7 @@
           text-align: center; <!-- to clean it up a little --> ">
 
         <!-- When adding image to html you need to use absolute url -->
-        <img src:"http://...png" style=" 
+        <img src="http://...png" style=" 
            background-color: ...;
            display: ...;
            max-width: 100%
