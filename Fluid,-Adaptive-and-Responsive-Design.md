@@ -122,6 +122,8 @@ example with tablet:
 
 #Responsive Media
 
+###Responsive Images
+
 - save image out larger and use `max-width:100%` so you can get full resolution
 
 ```css
@@ -137,6 +139,18 @@ But also for following media:
 - `embed{ max-width:100%; }`
 - `object{ max-width:100%; }`
 - `video{ max-width:100%; }`
+
+###Retina Images
+
+Retina images = 1.5-2 times the pixel density (Use Media queries to target them)
+
+```css
+@media 
+only screen and (-webkit-min-device-pixel-ratio: 1.5),
+only screen and (min-device-pixel-ratio: 1.5){
+/*Styles*/
+}
+```
 
 
 
