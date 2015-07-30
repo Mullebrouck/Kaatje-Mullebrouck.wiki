@@ -3,6 +3,7 @@
 - Fluid layout = layout that scales
 - Fixed layout = layout that is static
 
+**Don't set `fixed widths` on elements that do not need it**
 
 ###Converting `pixels` into `ems`
 
