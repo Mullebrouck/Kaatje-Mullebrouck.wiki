@@ -15,6 +15,8 @@
 - Target = target font-size
 - Content = Font-sie containing element
 
+Convert tool: http://responsv.com/flexible-math/
+
 ###Fluid site
 
 - fluid grid
@@ -25,4 +27,3 @@ Using Formula:
 
 **Flexible Margins**
 - content = width of elements container
-
