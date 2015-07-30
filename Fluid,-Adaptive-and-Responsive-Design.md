@@ -157,7 +157,29 @@ Example:
 - NAME.png = 200px
 - NAME@2x.png = 400px --> Adding `@2x` to your name
 
+**Show to add**
 
+Example
+logo.png = 12px by 16px
+logo@2x.png = 24px by 32px
+```css
+/*ORIGINAL CSS*/
+.logo {
+  background-image: url(images/logo.png) no-repeat;
+}
+```
+```css
+/*ADDING MEDIA QUERY*/
+@media 
+only screen and (-webkit-min-device-pixel-ratio: 1.5),
+only screen and (min-device-pixel-ratio: 1.5){
+  .logo{
+    bakground-image: url(images/logo@2x.png) no-repeat;
+    -webkit-background-size: 12px 16px;
+    background-size: 12px 16px; (needs to be equal to original image)
+  }
+}
+```
 
 
 
