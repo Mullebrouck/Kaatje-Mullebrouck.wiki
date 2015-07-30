@@ -71,8 +71,24 @@ with standard phone height:
   }
 }
 ```
-screen = media type
-max-width = query
+- screen = media type
+- max-width = query
+
+**Place your queries at bottom of your stylesheet**
+
+- to stack two blocks of content that would be next to each other on the desktop, we will inherit them: 
+```css
+.box {
+  ...
+  ...
+  width: inherit;
+}
+.BLOCK1 {
+  float: none;
+}
+.BLOCK2 {
+  float:none;
+}
 
 
 
