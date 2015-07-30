@@ -23,8 +23,8 @@ start with `:` = selecting element based on state and position
 
 #Psuedo Element
 
-` :before / :after `
-` :first-letter / :first-line`
+- ` :before / :after `
+- ` :first-letter / :first-line`
 
 To use always add `content:' ' ` element:
 
