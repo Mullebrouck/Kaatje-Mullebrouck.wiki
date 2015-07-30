@@ -38,3 +38,42 @@ Using Formula:
 - context (device)
 - content (how will it adapt?)
 
+###Adaptive Markup
+
+example: 
+- header
+- menu
+- about
+
+###Break Points
+
+- where design breaks down
+- in adaptive design will be height and width of target viewport
+- standard phone is height: 420px and width: 320px
+
+###Media Queries
+
+```html
+<link rel="stylesheet" href="global.css" media="all" />
+<link rel="stylesheet" href="main.css" media="screen" />
+<link rel="stylesheet" href="paper.css" media="print" />
+```
+with standard phone height:
+```css
+@media screen and (max-width: 320px) {
+  body {
+    font-size: 100%;
+  }
+}
+@media screen and (min-width: 1024px) {
+  body {
+    font-size: 100%;
+  }
+}
+```
+screen = media type
+max-width = query
+
+
+
+
