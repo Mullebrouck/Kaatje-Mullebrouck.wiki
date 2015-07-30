@@ -1,3 +1,5 @@
+- standard phone is height: 420px and width: 320px
+- standard tablet width : 768px
 #Fluid Layout
 
 - Fluid layout = layout that scales
@@ -49,7 +51,6 @@ example:
 
 - where design breaks down
 - in adaptive design will be height and width of target viewport
-- standard phone is height: 420px and width: 320px
 
 ###Media Queries
 
@@ -89,6 +90,37 @@ with standard phone height:
 .BLOCK2 {
   float:none;
 }
+```
+
+#Responsive Design
+
+= content defines break point
+
+```css
+@media screen and (max-width: BREAKPOINT px) {
+ ADJUSTED CSS STYLES
+}
+```
+
+example with tablet:
+
+```css
+@media screen and (max-width: 768px) {
+   .box {
+      ...
+      ...
+      width: inherit; --> so boxes go on top of each other
+   }
+   .BLOCK1 {
+     float: none;
+   }
+   .BLOCK2 {
+     float:none;
+   }
+```
+
+
+
 
 
 
