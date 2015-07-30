@@ -199,7 +199,7 @@ only screen and (min-device-pixel-ratio: 1.5){
 
   /*fallback content for non-js or non-media-query-supporting-browsers*/
   <noscript>
-    <source src="content-image.jpeg" alt="ADD TEXT"/>
+    <img src="content-image.jpeg" alt="ADD TEXT"/>
   </noscript>
 
 </picture>
