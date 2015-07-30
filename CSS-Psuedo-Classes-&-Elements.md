@@ -21,6 +21,8 @@ start with `:` = selecting element based on state and position
 - `:nth-child(2n+1)` = selecting odd elements
 - `:nth-child(3n+3)` = selecting every third element
 - `:nth-child(4n+4)` = selecting every fourth element
+- `:nth-child(3n+1)` = selecting every third element starting at number 1
+
 #Psuedo Element
 
 - ` :before / :after `
@@ -51,5 +53,4 @@ article p:last-child:after {
   content: CODE FOR DECORATIVE ELEMENT;
 }
 ```
-
 
