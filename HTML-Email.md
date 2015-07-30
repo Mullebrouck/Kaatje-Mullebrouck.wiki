@@ -8,7 +8,9 @@
     <title>HTML Email Base</title>
     <meta name="viewport" content="width=device-width" />
   </head>
+
   <body style="margin:0; padding:o;"> <!-- resetting styles-->
+
     <!--adding background to complete -->
     <div style=" 
         background-color: ...;
@@ -27,6 +29,7 @@
            max-width: 100%
            padding: 12px o;"
            width="..."; />
+
         <!--adding styles to each < > -->
         <h1 style="
            color: ...;
@@ -39,14 +42,14 @@
 
         <!-- using container, font and reset styles -->
         <p style="
-           background: ...; <!-- container style -->
-           color: ...; <!-- container style -->
-           font-family: .....; <!-- font style -->
-           font-size: ....; <!-- font style -->
-           line-height: ....; <!-- font style -->
-           margin: 0; <!-- reset styles -->
-           padding: ...; <!-- container style -->
-           text-transform: ...; "> <!-- font style -->
+           background: ...; 
+           color: ...; 
+           font-family: .....; 
+           font-size: ....; 
+           line-height: ....; 
+           margin: 0; 
+           padding: ...; 
+           text-transform: ...; "> 
            ...
            </p>     
       </div>
