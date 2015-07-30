@@ -190,6 +190,7 @@ only screen and (min-device-pixel-ratio: 1.5){
 <picture alt="ADD TEXT">
 
   /*smallest size first -- no @media qualifier*/
+  /*ADDING MEDIA QUERY*/
   <source src="content-image.jpeg" />
 
   /*larger size -- send to viewport 800px wide and up*/
@@ -202,7 +203,6 @@ only screen and (min-device-pixel-ratio: 1.5){
 
 </picture>
 ```
-
 
 
 
