@@ -186,7 +186,7 @@ only screen and (min-device-pixel-ratio: 1.5){
 - creates `<picture>` element
 - need to put `picturefill.js` into <head>
 
-```
+```css
 <picture alt="ADD TEXT">
 
   /*smallest size first -- no @media qualifier*/
