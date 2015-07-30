@@ -27,3 +27,14 @@ Using Formula:
 
 **Flexible Margins**
 - content = width of elements container
+
+#Adaptive Design
+
+= designing for specific context
+
+4 Design keys:
+- user?
+- how they will use the site?
+- context (device)
+- content (how will it adapt?)
+
