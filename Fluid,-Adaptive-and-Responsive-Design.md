@@ -117,7 +117,31 @@ example with tablet:
    .BLOCK2 {
      float:none;
    }
+}
 ```
+
+#Responsive Media
+
+- save image out larger and use `max-width:100%` so you can get full resolution
+
+```css
+img {
+  max-width: 100%;
+}
+about img {
+  width: 29%;
+}
+```
+But also for following media:
+- `img{ max-width:100%; }`
+- `embed{ max-width:100%; }`
+- `object{ max-width:100%; }`
+- `video{ max-width:100%; }`
+
+
+
+
+
 
 
 
