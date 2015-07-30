@@ -28,7 +28,7 @@
            display: ...;
            max-width: 100%
            padding: 12px o;"
-           width="..."; />
+           width="..."; /> <!-- no need to add px, because it will read it in px-->
 
         <!--adding styles to each < > -->
         <h1 style="
