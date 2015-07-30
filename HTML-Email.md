@@ -16,7 +16,7 @@
 Example:
 
 ```html
-/*adding background*/
+adding background
 <div style=" 
     background-color: ...;
     background-image: url(...png); ">
