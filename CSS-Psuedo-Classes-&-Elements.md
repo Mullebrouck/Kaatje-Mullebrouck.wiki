@@ -5,15 +5,15 @@ start with `:` = selecting element based on state and position
 ```css
 :first-child / :last-child / :only-child
 ```
-links:
+**links**
 ```css
 :hover / :focus / :active / :visited
 ```
-nth-child:
+**nth-child**
 ```css
 :nth-child() / :nth-of-type()
 ```
-:nth-child(an + b)` = intervals of a, starting with element at position b or 0
+`:nth-child(an + b)` = intervals of a, starting with element at position b or 0
 
 - `:nth-child(even)` = selecting even elements
 - `:nth-child(odd)` = selecting odd elements
