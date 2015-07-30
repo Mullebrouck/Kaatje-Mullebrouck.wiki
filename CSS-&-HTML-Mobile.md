@@ -1,5 +1,9 @@
 #Fluid Layout
 
+- Fluid layout = layout that scales
+- Fixed layout = layout that is static
+
+
 ###Converting `pixels` into `ems`
 
 - default font-size browser = 16px
@@ -9,4 +13,15 @@
 `Target / content = Result`
 - Target = target font-size
 - Content = Font-sie containing element
+
+###Fluid site
+
+- fluid grid
+- relative values should be in `%` instead of `px`
+
+Using Formula:
+`Target / content = Result`
+
+**Flexible Margins**
+- content = width of elements container
 
