@@ -151,6 +151,13 @@ only screen and (min-device-pixel-ratio: 1.5){
 /*Styles*/
 }
 ```
+**Saving images for retina**
+
+Example: 
+- NAME.png = 200px
+- NAME@2x.png = 400px --> Adding `@2x` to your name
+
+
 
 
 
