@@ -22,9 +22,11 @@ start with `:` = selecting element based on state and position
 - `:nth-child(3n)` = selecting every third element
 
 #Psuedo Element
+` :before / :after `
 
 example adding decorative element to last paragraph:
-- don't add in <p>, but use css instead
+
+- don't add in `<p>`, but use css instead
 ```html
 <article>
   <p> TEXT TEXT TEXT </p>
