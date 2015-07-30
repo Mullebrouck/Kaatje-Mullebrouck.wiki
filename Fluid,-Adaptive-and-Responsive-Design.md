@@ -190,10 +190,10 @@ only screen and (min-device-pixel-ratio: 1.5){
 ```html
 <picture alt="ADD TEXT">
 
-  <!--smallest size first -- no @media qualifier-->
+  <!--smallest size first - no @media qualifier-->
   <source src="content-image.jpeg" />
 
-  <!--larger size -- send to viewport 800px wide and up-->
+  <!--larger size - send to viewport 800px wide and up-->
   <source src="content-image-large.jpeg" media="(min-width:800px)" />
 
   <!--fallback content for non-js or non-media-query-supporting-browsers-->
