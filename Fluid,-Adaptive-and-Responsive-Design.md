@@ -181,7 +181,29 @@ only screen and (min-device-pixel-ratio: 1.5){
 }
 ```
 
+###Picturefill
 
+- creates `<picture>` element
+- need to put `picturefill.js` into <head>
+
+```html
+<picture alt="ADD TEXT">
+
+  <! --smallest size first -- no @media qualifier-->
+  <source src="content-image.jpeg" />
+
+  <! --larger size -- send to viewport 800px wide and up-->
+  <source src="content-image-large.jpeg" media="(min-width:800px)" />
+
+</picture>
+
+  <! --fallback content for non-js or non-media-query-supporting-browsers-->
+  <noscript>
+    <source src="content-image.jpeg" alt="ADD TEXT"/>
+  </noscript>
+
+</picture>
+```
 
 
 
