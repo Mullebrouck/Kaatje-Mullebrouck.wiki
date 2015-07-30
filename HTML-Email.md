@@ -8,10 +8,20 @@
 <img src:"...png" style=" 
      background-color: ...;
      display: ...;
-     width: ...; />
+     width: ...; "/>
 <h1> ... </h1>
 <p>  ... </p>
 ```
+
+Example:
+
+```html
+/*adding background*/
+<div style=" 
+    background-color: ...;
+    background-image: url(...png); ">
+```
+
 
 
  
