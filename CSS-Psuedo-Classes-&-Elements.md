@@ -20,3 +20,22 @@ start with `:` = selecting element based on state and position
 - `:nth-child(2n)` = selecting even elements
 - `:nth-child(2n+1)` = selecting odd elements
 - `:nth-child(3n)` = selecting every third element
+
+#Psuedo Element
+
+example adding decorative element to last paragraph:
+- don't add in <p>, but use css instead
+```html
+<article>
+  <p> TEXT TEXT TEXT </p>
+  <p> TEXT TEXT TEXT </p>
+</article>
+```
+```css
+article p:last-child:after {
+  content: CODE FOR DECORATIVE ELEMENT;
+}
+```
+
+
+
