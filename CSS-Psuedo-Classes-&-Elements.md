@@ -22,7 +22,20 @@ start with `:` = selecting element based on state and position
 - `:nth-child(3n)` = selecting every third element
 
 #Psuedo Element
+
 ` :before / :after `
+` :first-letter / :first-line`
+
+To use always add `content:' ' ` element:
+
+```css
+figure:before; {
+  content: ' ';
+  background: url(IMAGE);
+  ....
+}
+```
+
 
 example adding decorative element to last paragraph:
 
