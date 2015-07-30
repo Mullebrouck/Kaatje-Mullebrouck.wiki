@@ -195,8 +195,6 @@ only screen and (min-device-pixel-ratio: 1.5){
   /*larger size -- send to viewport 800px wide and up*/
   <source src="content-image-large.jpeg" media="(min-width:800px)" />
 
-</picture>
-
   /*fallback content for non-js or non-media-query-supporting-browsers*/
   <noscript>
     <img src="content-image.jpeg" alt="ADD TEXT"/>
