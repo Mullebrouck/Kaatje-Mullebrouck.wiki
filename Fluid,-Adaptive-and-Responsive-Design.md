@@ -1,5 +1,6 @@
 - standard phone is height: 420px and width: 320px
 - standard tablet width : 768px
+
 #Fluid Layout
 
 - Fluid layout = layout that scales
@@ -189,20 +190,19 @@ only screen and (min-device-pixel-ratio: 1.5){
 ```html
 <picture alt="ADD TEXT">
 
-  //smallest size first -- no @media qualifier
+  <!--smallest size first -- no @media qualifier-->
   <source src="content-image.jpeg" />
 
-  /*larger size -- send to viewport 800px wide and up*/
+  <!--larger size -- send to viewport 800px wide and up-->
   <source src="content-image-large.jpeg" media="(min-width:800px)" />
 
-  /*fallback content for non-js or non-media-query-supporting-browsers*/
+  <!--fallback content for non-js or non-media-query-supporting-browsers-->
   <noscript>
     <img src="content-image.jpeg" alt="ADD TEXT"/>
   </noscript>
 
 </picture>
 ```
-
 
 
 
